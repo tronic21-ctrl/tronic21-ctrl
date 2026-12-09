@@ -40,7 +40,7 @@ Self-directed Web3 developer from **Indonesia** with a background in **Developme
 ![Tests](https://img.shields.io/badge/tests-186%20passing-38bdf8?style=flat-square&labelColor=060d1a)
 ![Contract](https://img.shields.io/badge/contract-verified%20on%20QIE%20Mainnet-38bdf8?style=flat-square&labelColor=060d1a)
 ![Token](https://img.shields.io/badge/token-QUSDC-38bdf8?style=flat-square&labelColor=060d1a)
-![Hackathon](https://img.shields.io/badge/QIE%20Hackathon%203.0-submitted-818cf8?style=flat-square&labelColor=060d1a)
+![Hackathon](https://img.shields.io/badge/QIE%20Hackathon%203.0-participant-818cf8?style=flat-square&labelColor=060d1a)
 
 ```mermaid
 flowchart LR
@@ -72,7 +72,7 @@ flowchart LR
 ![Tests](https://img.shields.io/badge/tests-22%20passing-38bdf8?style=flat-square&labelColor=060d1a)
 ![Coverage](https://img.shields.io/badge/contract%20coverage-100%25-38bdf8?style=flat-square&labelColor=060d1a)
 ![Contracts](https://img.shields.io/badge/contracts-2%20verified%20on%20BscScan-f0b90b?style=flat-square&labelColor=060d1a)
-![Hackathon](https://img.shields.io/badge/Indonesia%20Web3%20Hackathon%202026-submitted-818cf8?style=flat-square&labelColor=060d1a)
+![Hackathon](https://img.shields.io/badge/Indonesia%20Web3%20Hackathon%202026-participant-818cf8?style=flat-square&labelColor=060d1a)
 
 ```mermaid
 flowchart LR
